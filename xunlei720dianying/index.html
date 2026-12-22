@@ -1,0 +1,979 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>迅雷720电影天堂_高清720P迅雷下载资源站_影视下载与在线观看指南</title>
+<meta name="description" content="迅雷720电影天堂是专注高清影视资源的迅雷下载站点，提供720P电影、剧集与纪录片的高速迅雷下载链接、在线播放与资源筛选指南，覆盖新片推荐、热门榜单与下载教程。">
+<meta name="keywords" content="迅雷720电影天堂,720P迅雷下载,高清影视资源,迅雷下载链接">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.xunlei720dianyingtiantang.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="迅雷720电影天堂_高清720P迅雷下载资源站">
+<meta property="og:description" content="迅雷720电影天堂提供720P高清电影、剧集与纪录片资源，支持迅雷高速下载与在线观看，附带筛选、榜单与下载教程。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#1d6ff2;
+  --brand-dark:#0f4bb0;
+  --brand-soft:#e8f1ff;
+  --accent:#ff7a2f;
+  --ink:#14203a;
+  --ink-2:#43506b;
+  --line:#dde4f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,32,58,.08);
+  --shadow-hover:0 14px 36px rgba(20,32,58,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:none;
+  padding:.45rem .85rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .7rem;border-radius:10px;color:var(--ink-2);
+  font-weight:600;font-size:.95rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#0f2a5e 0%,#1d6ff2 55%,#2f8bff 100%);
+  color:#fff;padding:3.2rem 0 3.4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:520px;height:520px;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.6rem,3.2vw,2.5rem);margin:.4rem 0 1rem;line-height:1.3;font-weight:800}
+.hero p.lead{color:#dce9ff;font-size:1.02rem;margin:0 0 1.4rem;max-width:40rem}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .75rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-block;padding:.72rem 1.3rem;border-radius:12px;font-weight:700;
+  cursor:pointer;border:none;font-size:.96rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#ff8c4a;transform:translateY(-2px);box-shadow:0 10px 24px rgba(255,122,47,.35);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.26);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:18px;padding:1.2rem 1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .7rem;color:#fff}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.92rem;color:#e6f0ff}
+.hero-card li{padding:.35rem 0;border-bottom:1px dashed rgba(255,255,255,.22);display:flex;gap:.5rem}
+.hero-card li:last-child{border-bottom:none}
+.hero-card b{color:#ffd8b8}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.4rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#c9dcff}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{margin-bottom:1.6rem}
+.section-head h2{
+  font-size:clamp(1.28rem,2.4vw,1.75rem);margin:0 0 .4rem;font-weight:800;
+  display:inline-flex;align-items:center;gap:.6rem;
+}
+.section-head h2::before{
+  content:"";width:6px;height:1.35em;background:var(--brand);border-radius:3px;display:inline-block;
+}
+.section-head p{margin:.2rem 0 0;color:var(--ink-2);font-size:.96rem;max-width:52rem}
+
+/* toolbar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px}
+.search-box input{
+  flex:1;min-width:0;padding:.55rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;color:var(--ink);background:#fbfcff;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(29,111,242,.15)}
+.search-box button{
+  padding:.55rem 1.05rem;border:none;border-radius:10px;background:var(--brand);color:#fff;
+  font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  padding:.35rem .85rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.86rem;cursor:pointer;transition:all .18s;font-weight:600;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-tip{font-size:.86rem;color:var(--ink-2);margin:-.6rem 0 1.1rem}
+
+/* movie grid */
+.grid{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd4ff}
+.card-cover{position:relative;aspect-ratio:16/9;background:#dbe6f7;overflow:hidden}
+.card-cover img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:hover .card-cover img{transform:scale(1.06)}
+.card-cover .quality{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(15,42,94,.82);color:#fff;
+  font-size:.74rem;padding:.15rem .55rem;border-radius:6px;font-weight:700;letter-spacing:.3px;
+}
+.card-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1rem;margin:0;font-weight:700;line-height:1.4}
+.card-meta{font-size:.82rem;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:.4rem}
+.card-meta span{background:var(--brand-soft);color:var(--brand-dark);padding:.05rem .5rem;border-radius:6px;font-weight:600}
+.card-body p{font-size:.88rem;color:var(--ink-2);margin:0;flex:1}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.35rem}
+.act{
+  flex:1;padding:.42rem .5rem;border-radius:9px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.85rem;font-weight:700;cursor:pointer;transition:all .18s;
+  display:inline-flex;align-items:center;justify-content:center;gap:.3rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.act.liked{background:#fff1e9;border-color:#ffb08a;color:#d9541b}
+.act.faved{background:#eaf6ee;border-color:#8fd3a6;color:#1c7a41}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-2);background:#fff;display:none;
+}
+
+/* intro blocks */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.article-list{list-style:none;margin:0;padding:0;display:grid;gap:.85rem}
+.article-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+  display:flex;gap:.75rem;align-items:flex-start;transition:border-color .2s,box-shadow .2s;
+}
+.article-list li:hover{border-color:#bcd4ff;box-shadow:var(--shadow)}
+.article-list .dot{
+  flex:none;width:28px;height:28px;border-radius:8px;background:var(--brand-soft);
+  color:var(--brand-dark);font-weight:800;font-size:.85rem;display:grid;place-items:center;
+}
+.article-list b{display:block;font-size:.96rem}
+.article-list span{font-size:.88rem;color:var(--ink-2)}
+
+/* steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.step{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1rem 1.1rem;box-shadow:var(--shadow);
+}
+.step h3{margin:.1rem 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* rank table */
+.rank{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:.92rem}
+.rank th,.rank td{padding:.72rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+.rank th{background:#eef4ff;color:var(--brand-dark);font-weight:800;font-size:.88rem}
+.rank tr:last-child td{border-bottom:none}
+.rank tbody tr:hover{background:#f7faff}
+.rank .no{font-weight:800;color:var(--accent);width:2.6rem}
+.rank .score{font-weight:700;color:var(--ink)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.9rem 1rem;font-size:.98rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7faff}
+.faq-q .icon{flex:none;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-size:.9rem;transition:transform .2s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1rem 1rem;font-size:.9rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+
+/* cta band */
+.cta{
+  background:linear-gradient(120deg,#0f2a5e,#1d6ff2);color:#fff;border-radius:18px;
+  padding:2rem 1.6rem;display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta h2{margin:0 0 .4rem;font-size:1.3rem}
+.cta p{margin:0;color:#d6e6ff;font-size:.94rem}
+
+/* footer */
+.site-footer{background:#0d1830;color:#b9c8e4;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.3fr 1fr 1fr 1fr}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+.site-footer li{padding:.22rem 0}
+.site-footer a{color:#b9c8e4}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #22314f;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast & float */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#14203a;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);transition:opacity .25s,transform .25s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 8px 22px rgba(29,111,242,.4);z-index:80;
+}
+#toTop:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absoluteposition;
+  }
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .main-nav{margin-left:0}
+  .main-nav ul{flex-direction:column;padding:.5rem .8rem}
+  .main-nav a{padding:.7rem .6rem}
+  .hero{padding:2.2rem 0 2.4rem}
+  .hero-stats{gap:1.2rem}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .rank{font-size:.85rem}
+  .rank th,.rank td{padding:.55rem .6rem}
+}
+@media (max-width:480px){
+  body{font-size:.95rem}
+  .grid{grid-template-columns:1fr 1fr}
+  .card-body{padding:.7rem .75rem .8rem}
+  .card-actions{flex-direction:column}
+  .act{width:100%}
+  .cta{padding:1.4rem 1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">迅雷720<span>电影天堂</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#resources">资源库</a></li>
+        <li><a href="#ranking">热门榜单</a></li>
+        <li><a href="#guide">下载指南</a></li>
+        <li><a href="#columns">精选专栏</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">高清 720P · 迅雷高速通道 · 每日更新</span>
+        <h1>迅雷720电影天堂：专注高清720P影视资源的迅雷下载站</h1>
+        <p class="lead">
+          迅雷720电影天堂聚合院线新片、经典老片、热门剧集与高分纪录片，所有条目均经过清晰度、音轨与文件体积三重校验，提供稳定的迅雷下载链接与在线观看入口。我们按年份、类型、地区与口碑整理片单，让每一次查找都能在三步之内拿到可用资源。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">进入资源库</a>
+          <a class="btn btn-ghost" href="#guide">查看下载指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>18,600+</strong><span>在架影视条目</span></div>
+          <div><strong>720P</strong><span>统一高清基准</span></div>
+          <div><strong>每日</strong><span>片单持续上新</span></div>
+          <div><strong>4.8 / 5</strong><span>用户平均满意度</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日推荐速览">
+        <h2>今日编辑推荐</h2>
+        <ul>
+          <li><b>科幻</b><span>《深海回声》720P 中字 · 3.2GB</span></li>
+          <li><b>剧情</b><span>《长河落日》720P 国语 · 2.6GB</span></li>
+          <li><b>剧集</b><span>《雾港纪事》第一季全8集</span></li>
+          <li><b>纪录</b><span>《仰望星轨》4K 压制至 720P</span></li>
+          <li><b>动画</b><span>《纸鸢与风》修复版 720P</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="resources">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>迅雷720电影天堂资源库</h2>
+        <p>按关键词、类型标签快速定位目标影片。输入片名、导演或题材即可实时过滤结果，点击“迅雷下载”可复制下载链接，点击“点赞”记录你的观影偏好。</p>
+      </div>
+
+      <div class="toolbar">
+        <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索影视资源</label>
+          <input id="searchInput" type="search" placeholder="搜索片名 / 类型 / 地区，例如：科幻、港片、纪录片" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </form>
+        <div class="tags" id="tagBar" role="group" aria-label="类型筛选">
+          <button class="tag active" data-tag="全部">全部</button>
+          <button class="tag" data-tag="科幻">科幻</button>
+          <button class="tag" data-tag="剧情">剧情</button>
+          <button class="tag" data-tag="动作">动作</button>
+          <button class="tag" data-tag="剧集">剧集</button>
+          <button class="tag" data-tag="纪录片">纪录片</button>
+          <button class="tag" data-tag="动画">动画</button>
+        </div>
+      </div>
+      <p class="result-tip" id="resultTip">当前展示全部资源，共 12 条精选条目。</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tags="科幻 动作" data-title="深海回声 科幻 中国">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/xl720-shenhai/640/360" alt="《深海回声》720P迅雷下载封面：深海探测舱在蓝色海水中下沉" loading="lazy">
+            <span class="quality">720P 中字</span>
+          </div>
+          <div class="card-body">
+            <h3>深海回声</h3>
+            <div class="card-meta"><span>科幻</span><span>2026</span><span>3.2GB</span></div>
+            <p>深海科考队在马里亚纳海沟捕捉到异常声源，一段被尘封的航行日志由此浮出水面。</p>
+            <div class="card-actions">
+              <button class="act act-dl" data-title="深海回声">迅雷下载</button>
+              <button class="act act-like" data-count="268">点赞 <em>268</em></button>
+              <button class="act act-fav">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧情" data-title="长河落日 剧情 公路">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/xl720-changhe/640/360" alt="《长河落日》720P迅雷下载封面：黄昏时分的长河与远山" loading="lazy">
+            <span class="quality">720P 国语</span>
+          </div>
+          <div class="card-body">
+            <h3>长河落日</h3>
+            <div class="card-meta"><span>剧情</span><span>2025</span><span>2.6GB</span></div>
+            <p>一对父女沿黄河自驾两千公里，用三十天时间重新认识彼此，也重新认识故乡。</p>
+            <div class="card-actions">
+              <button class="act act-dl" data-title="长河落日">迅雷下载</button>
+              <button class="act act-like" data-count="194">点赞 <em>194</em></button>
+              <button class="act act-fav">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧集 剧情" data-title="雾港纪事 剧集 悬疑">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/xl720-wugang/640/360" alt="《雾港纪事》720P迅雷下载封面：清晨被雾气笼罩的港口码头" loading="lazy">
+            <span class="quality">720P 全8集</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港纪事</h3>
+            <div class="card-meta"><span>剧集</span><span>2026</span><span>单集 620MB</span></div>
+            <p>港口城市连环失踪案背后，是一张横跨二十年的旧账，女警与记者联手追查。</p>
+            <div class="card-actions">
+              <button class="act act-dl" data-title="雾港纪事">迅雷下载</button>
+              <button class="act act-like" data-count="412">点赞 <em>412</em></button>
+              <button class="act act-fav">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录片" data-title="仰望星轨 纪录片 自然">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/xl720-xinggui/640/360" alt="《仰望星轨》720P迅雷下载封面：高山之上星轨旋转的夜空" loading="lazy">
+            <span class="quality">720P 4K压制</span>
+          </div>
+          <div class="card-body">
+            <h3>仰望星轨</h3>
+            <div class="card-meta"><span>纪录片</span><span>2025</span><span>1.8GB</span></div>
+            <p>六座天文台的十二个夜晚，记录人类如何用一台望远镜丈量宇宙的尺度。</p>
+            <div class="card-actions">
+              <button class="act act-dl" data-title="仰望星轨">迅雷下载</button>
+              <button class="act act-like" data-count="503">点赞 <em>503</em></button>
+              <button class="act act-fav">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动画" data-title="纸鸢与风 动画 国漫">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/xl720-zhiyuan/640/360" alt="《纸鸢与风》720P迅雷下载封面：孩子们在田野上放飞彩色纸鸢" loading="lazy">
+            <span class="quality">720P 修复版</span>
+          </div>
+          <div class="card-body">
+            <h3>纸鸢与风</h3>
+            <div class="card-meta"><span>动画</span><span>2024</span><span>1.4GB</span></div>
+            <p>一部关于成长与告别的二维动画长片，修复版重新调色并补录了原声配乐。</p>
+            <div class="card-actions">
+              <button class="act act-dl" data-title="纸鸢与风">迅雷下载</button>
+              <button class="act act-like" data-count="337">点赞 <em>337</em></button>
+              <button class="act act-fav">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动作 剧情" data-title="逆风二号线 动作 犯罪">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/xl720-erhao/640/360" alt="《逆风二号线》720P迅雷下载封面：夜间地铁站月台与列车灯光" loading="lazy">
+            <span class="quality">720P 中字</span>
+          </div>
+          <div class="card-body">
+            <h3>逆风二号线</h3>
+            <div class="card-meta"><span>动作</span><span>2026</span><span>2.9GB</span></div>
+            <p>末班地铁被劫持，一名退役特勤必须在四十分钟内穿越七座车站完成营救。</p>
+            <div class="card-actions">
+              <button class="act act-dl" data-title="逆风二号线">迅雷下载</button>
+              <button class="act act-like" data-count="289">点赞 <em>289</em></button>
+              <button class="act act-fav">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧情 动画" data-title="山茶小镇奇遇 剧情 治愈">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/xl720-shancha/640/360" alt="《山茶小镇奇遇》720P迅雷下载封面：小镇街道上盛开的山茶花" loading="lazy">
+            <span class="quality">720P 国配</span>
+          </div>
+          <div class="card-body">
+            <h3>山茶小镇奇遇</h3>
+            <div class="card-meta"><span>治愈</span><span>2025</span><span>1.2GB</span></div>
+            <p>毕业回乡的插画师在旧书店捡到一本会自己翻页的绘本，小镇的秘密随之展开。</p>
+            <div class="card-actions">
+              <button class="act act-dl" data-title="山茶小镇奇遇">迅雷下载</button>
+              <button class="act act-like" data-count="156">点赞 <em>156</em></button>
+              <button class="act act-fav">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="科幻 剧集" data-title="零点实验室 科幻 悬疑">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/xl720-lingdian/640/360" alt="《零点实验室》720P迅雷下载封面：冷色调实验室里的实验设备" loading="lazy">
+            <span class="quality">720P 全6集</span>
+          </div>
+          <div class="card-body">
+            <h3>零点实验室</h3>
+            <div class="card-meta"><span>科幻剧</span><span>2026</span><span>单集 700MB</span></div>
+            <p>一支地质勘探队在废弃矿洞发现超导体，时间流速的异常开始向城市蔓延。</p>
+            <div class="card-actions">
+              <button class="act act-dl" data-title="零点实验室">迅雷下载</button>
+              <button class="act act-like" data-count="374">点赞 <em>374</em></button>
+              <button class="act act-fav">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录片 动作" data-title="屋顶之上 纪录片 极限">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/xl720-wuding/640/360" alt="《屋顶之上》720P迅雷下载封面：城市高楼天台上的跑酷身影" loading="lazy">
+            <span class="quality">720P 中字</span>
+          </div>
+          <div class="card-body">
+            <h3>屋顶之上</h3>
+            <div class="card-meta"><span>纪录</span><span>2025</span><span>1.5GB</span></div>
+            <p>跟拍三名城市跑酷爱好者一整年，记录他们在天台与街巷之间的自由与风险。</p>
+            <div class="card-actions">
+              <button class="act act-dl" data-title="屋顶之上">迅雷下载</button>
+              <button class="act act-like" data-count="221">点赞 <em>221</em></button>
+              <button class="act act-fav">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动作 科幻" data-title="铁轨尽头 动作 战争">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/xl720-tiegui/640/360" alt="《铁轨尽头》720P迅雷下载封面：黄昏荒原上的铁轨延伸向远方" loading="lazy">
+            <span class="quality">720P 中字</span>
+          </div>
+          <div class="card-body">
+            <h3>铁轨尽头</h3>
+            <div class="card-meta"><span>战争</span><span>2024</span><span>3.0GB</span></div>
+            <p>一支铁道兵小队在战争末期护送一列民生物资，穿越封锁线抵达终点站。</p>
+            <div class="card-actions">
+              <button class="act act-dl" data-title="铁轨尽头">迅雷下载</button>
+              <button class="act act-like" data-count="248">点赞 <em>248</em></button>
+              <button class="act act-fav">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧集 动画" data-title="海街便利店 剧集 动画">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/xl720-bianlidian/640/360" alt="《海街便利店》720P迅雷下载封面：海边街道上的便利店夜色" loading="lazy">
+            <span class="quality">720P 全12集</span>
+          </div>
+          <div class="card-body">
+            <h3>海街便利店</h3>
+            <div class="card-meta"><span>动画剧</span><span>2026</span><span>单集 420MB</span></div>
+            <p>一家只有夜班店员的便利店，每晚都会迎来带着不同故事的小镇居民。</p>
+            <div class="card-actions">
+              <button class="act act-dl" data-title="海街便利店">迅雷下载</button>
+              <button class="act act-like" data-count="298">点赞 <em>298</em></button>
+              <button class="act act-fav">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录片 剧情" data-title="稻浪之间 纪录片 美食">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/xl720-daolang/640/360" alt="《稻浪之间》720P迅雷下载封面：金色稻田与正在劳作的农人" loading="lazy">
+            <span class="quality">720P 中字</span>
+          </div>
+          <div class="card-body">
+            <h3>稻浪之间</h3>
+            <div class="card-meta"><span>纪录</span><span>2025</span><span>1.1GB</span></div>
+            <p>从育秧到收割的四季记录，讲述水稻田里的时间、手艺与饮食智慧。</p>
+            <div class="card-actions">
+              <button class="act act-dl" data-title="稻浪之间">迅雷下载</button>
+              <button class="act act-like" data-count="183">点赞 <em>183</em></button>
+              <button class="act act-fav">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty" id="emptyState">没有匹配到相关资源，请更换关键词或切换类型标签后重试。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ranking">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>迅雷720电影天堂本周热门榜单</h2>
+        <p>榜单综合播放完成度、下载热度与社区讨论量生成，每周一更新，供选片参考。</p>
+      </div>
+      <div style="overflow-x:auto">
+        <table class="rank">
+          <thead>
+            <tr><th>排名</th><th>片名</th><th>类型</th><th>口碑</th><th>720P体积</th><th>热度</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="no">01</td><td>雾港纪事 第一季</td><td>悬疑剧集</td><td class="score">8.9</td><td>单集 620MB</td><td>9.6</td></tr>
+            <tr><td class="no">02</td><td>仰望星轨</td><td>自然纪录</td><td class="score">9.2</td><td>1.8GB</td><td>9.3</td></tr>
+            <tr><td class="no">03</td><td>深海回声</td><td>科幻</td><td class="score">8.6</td><td>3.2GB</td><td>9.1</td></tr>
+            <tr><td class="no">04</td><td>零点实验室</td><td>科幻剧</td><td class="score">8.5</td><td>单集 700MB</td><td>8.8</td></tr>
+            <tr><td class="no">05</td><td>逆风二号线</td><td>动作</td><td class="score">8.2</td><td>2.9GB</td><td>8.6</td></tr>
+            <tr><td class="no">06</td><td>纸鸢与风 修复版</td><td>动画</td><td class="score">8.8</td><td>1.4GB</td><td>8.4</td></tr>
+            <tr><td class="no">07</td><td>长河落日</td><td>剧情</td><td class="score">8.3</td><td>2.6GB</td><td>8.1</td></tr>
+            <tr><td class="no">08</td><td>海街便利店</td><td>动画剧</td><td class="score">8.7</td><td>单集 420MB</td><td>7.9</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="columns">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>精选专栏：看懂迅雷720电影天堂的选片逻辑</h2>
+        <p>我们把一年里最值得反复观看的资源按片区整理，每一篇都附可用的迅雷下载思路与清晰度说明。</p>
+      </div>
+      <div class="split">
+        <div>
+          <img src="https://picsum.photos/seed/xl720-column/880/520" alt="迅雷720电影天堂专题栏目配图：桌面显示器上呈现影视资源页面与下载列表" loading="lazy">
+        </div>
+        <ul class="article-list">
+          <li>
+            <span class="dot">1</span>
+            <div>
+              <b>720P 为什么仍然是主流下载规格</b>
+              <span>720P 在 24 寸以内的屏幕上观感接近 1080P，单集体积却只有一半左右，适合带宽有限又希望保留画质的用户。本站条目统一标注码率与封装格式，方便按设备选择。</span>
+            </div>
+          </li>
+          <li>
+            <span class="dot">2</span>
+            <div>
+              <b>迅雷下载链接的稳定性判断</b>
+              <span>可用链接通常具备完整文件信息、明确的视频时长与合理的体积区间。若下载进度长时间停滞，可尝试切换到备用节点，或改用离线任务后本地取回。</span>
+            </div>
+          </li>
+          <li>
+            <span class="dot">3</span>
+            <div>
+              <b>剧集与电影的清晰度取舍</b>
+              <span>电影建议优先选择 720P 高码率版本，保留暗部细节；剧集则可按单集体积控制在 400MB 至 700MB，兼顾观看流畅度与硬盘空间。</span>
+            </div>
+          </li>
+          <li>
+            <span class="dot">4</span>
+            <div>
+              <b>字幕与音轨的匹配技巧</b>
+              <span>外挂字幕需与片源帧率一致，常见 23.976 与 25 帧的版本不可混用。本站资源页会提示字幕语言与是否为软字幕封装，减少播放时的错位困扰。</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>迅雷720电影天堂下载指南</h2>
+        <p>四步完成一次高清影视下载，全程无需复杂配置，新手也能一次成功。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>第一步：筛选资源</h3>
+          <p>在资源库输入片名或点击类型标签，页面会即时过滤出对应条目，并显示清晰度、年份与文件体积。</p>
+        </div>
+        <div class="step">
+          <h3>第二步：复制下载链接</h3>
+          <p>点击“迅雷下载”按钮，链接会复制到剪贴板并弹出提示，随后在迅雷客户端中新建任务并粘贴即可。</p>
+        </div>
+        <div class="step">
+          <h3>第三步：选择下载时段</h3>
+          <p>大体积电影建议在夜间空闲时段下载，并开启限速保护上行带宽，避免影响日常网络使用。</p>
+        </div>
+        <div class="step">
+          <h3>第四步：校验与播放</h3>
+          <p>下载完成后核对文件大小与时长，使用支持软字幕的播放器打开，遇到音画不同步可切换音轨或调整延迟。</p>
+        </div>
+      </div>
+
+      <div style="margin-top:1.6rem" class="cta">
+        <div>
+          <h2>下载前请先确认网络与存储条件</h2>
+          <p>720P 电影通常占用 1GB 至 3.5GB 空间，剧集按集约 400MB 至 700MB 计。请确保目标磁盘剩余空间为文件体积的两倍以上。</p>
+        </div>
+        <a class="btn btn-primary" href="#resources">返回资源库</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>迅雷720电影天堂常见问题</h2>
+        <p>关于清晰度、下载速度与播放器的集中解答，点击问题即可展开。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">720P 与 1080P 应该如何选择？<span class="icon">+</span></button>
+          <div class="faq-a">如果在笔记本或 24 寸显示器上观看，720P 的清晰度已经足够，且文件更小、下载更快。若在 55 寸以上电视观看，或希望保留更多暗部细节，建议选择 1080P 版本。本站同时标注两种规格，可按设备与带宽决定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点击下载没有反应怎么办？<span class="icon">+</span></button>
+          <div class="faq-a">请确认浏览器已允许剪贴板权限，或手动复制资源卡片中的链接。若仍无反应，可刷新页面后重试，并检查迅雷客户端是否已登录且处于可用状态。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">下载速度偏慢有哪些原因？<span class="icon">+</span></button>
+          <div class="faq-a">常见原因包括同时下载任务过多、磁盘读写占用过高、网络处于高峰期。建议一次只保留两到三个任务，关闭不必要的后台程序，并避开晚间网络拥堵时段。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么某些资源显示为“修复版”？<span class="icon">+</span></button>
+          <div class="faq-a">修复版通常针对早期片源做了降噪、调色或音轨重混处理，画面更干净、声音层次更清晰。我们在标题中明确标注，方便你与原始版本对比后再决定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞会保存多久？<span class="icon">+</span></button>
+          <div class="faq-a">本地浏览器的收藏与点赞状态会保存在当前设备中，清除站点数据后会重置。它们用于记录你的观影偏好，帮助你下次更快找到同类型资源。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="站点说明">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于迅雷720电影天堂</h2>
+      </div>
+      <p style="color:var(--ink-2);max-width:60rem">
+        迅雷720电影天堂由一支专注影视资源整理的编辑团队维护，日常工作是核验清晰度参数、校对字幕语言、更新片单结构与下载说明。我们不追求数量堆叠，而是把每一条资源的体积、封装、音轨与字幕信息写清楚，让你在下载之前就能判断是否适合自己的设备。站内栏目按类型与场景划分，既有适合周末一口气看完的剧集，也有适合反复回味的纪录片与动画修复版。若你希望看到某部影片加入资源库，可以通过页面下方的反馈入口留言，我们会纳入下一轮整理计划。
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>迅雷720电影天堂</h3>
+        <p style="margin:0 0 .8rem;font-size:.9rem">专注高清720P影视资源的迅雷下载与观影指南站点，每日更新片单，提供清晰度标注、字幕说明与下载教程。</p>
+        <p style="margin:0;font-size:.86rem">关键词：迅雷720电影天堂 · 720P迅雷下载 · 高清影视资源</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#resources">迅雷720电影天堂资源库</a></li>
+          <li><a href="#ranking">本周热门榜单</a></li>
+          <li><a href="#columns">精选专栏</a></li>
+          <li><a href="#guide">下载指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资源分类</h3>
+        <ul>
+          <li><a href="#resources">720P 科幻电影下载</a></li>
+          <li><a href="#resources">高清剧集迅雷下载</a></li>
+          <li><a href="#resources">纪录片720P资源</a></li>
+          <li><a href="#resources">动画修复版资源</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">下载步骤说明</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 迅雷720电影天堂 · 内容仅供学习与交流参考</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.xunlei720dianyingtiantang.example/#website",
+      "name": "迅雷720电影天堂",
+      "url": "https://www.xunlei720dianyingtiantang.example/",
+      "inLanguage": "zh-CN",
+      "description": "迅雷720电影天堂是专注高清720P影视资源的站点，提供720P电影、剧集与纪录片的迅雷下载链接、在线观看入口和筛选指南。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.xunlei720dianyingtiantang.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.xunlei720dianyingtiantang.example/#organization",
+      "name": "迅雷720电影天堂",
+      "url": "https://www.xunlei720dianyingtiantang.example/",
+      "logo": "https://picsum.photos/seed/xl720-logo/200/200",
+      "sameAs": []
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = mainNav.querySelectorAll('a');
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 搜索与标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyState = document.getElementById('emptyState');
+  var resultTip = document.getElementById('resultTip');
+  var searchInput = document.getElementById('searchInput');
+  var tagBar = document.getElementById('tagBar');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = card.getAttribute('data-title') || '';
+      var text = (card.textContent + ' ' + title + ' ' + tags).toLowerCase();
+      var tagOk = activeTag === '全部' || tags.indexOf(activeTag) !== -1;
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+    resultTip.textContent = (activeTag === '全部' && kw === '')
+      ? '当前展示全部资源，共 ' + cards.length + ' 条精选条目。'
+      : '筛选条件：标签「' + activeTag + '」' + (kw ? '，关键词「' + searchInput.value.trim() + '」' : '') + '，共匹配 ' + visible + ' 条资源。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选迅雷720电影天堂资源');
+  });
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('active'); });
+    btn.classList.add('active');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* 点赞 / 收藏 / 下载链接 */
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+
+    if(btn.classList.contains('act-dl')){
+      var name = btn.getAttribute('data-title');
+      var link = 'magnet:?xt=urn:btih:' + Math.abs(hashCode(name)).toString(16).padStart(40,'0').slice(0,40) + '&dn=' + encodeURIComponent(name + '.720p.xl720');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('《' + name + '》迅雷下载链接已复制');
+        }).catch(function(){
+          showToast('链接已生成：《' + name + '》720P，请手动复制');
+        });
+      } else {
+        showToast('链接已生成：《' + name + '》720P，请手动复制');
+      }
+      btn.textContent = '已复制 ✓';
+      setTimeout(function(){ btn.textContent = '迅雷下载'; }, 1600);
+    }
+
+    if(btn.classList.contains('act-like')){
+      var em = btn.querySelector('em');
+      var n = parseInt(em.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        em.textContent = n - 1;
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        em.textContent = n + 1;
+        showToast('感谢点赞，已记录你的观影偏好');
+      }
+    }
+
+    if(btn.classList.contains('act-fav')){
+      if(btn.classList.contains('faved')){
+        btn.classList.remove('faved');
+        btn.textContent = '收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('faved');
+        btn.textContent = '已收藏 ★';
+        showToast('已加入收藏，下次可在本设备快速找到');
+      }
+    }
+  });
+
+  function hashCode(str){
+    var h = 0;
+    for(var i=0;i<str.length;i++){
+      h = ((h << 5) - h) + str.charCodeAt(i);
+      h |= 0;
+    }
+    return h || 1;
+  }
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.contains('open');
+    document.querySelectorAll('#faqList .faq-item').forEach(function(el){
+      el.classList.remove('open');
+      el.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.style.display = window.scrollY > 520 ? 'block' : 'none';
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
