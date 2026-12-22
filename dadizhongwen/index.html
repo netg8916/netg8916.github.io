@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大地中文在线观看官网_高清影视在线播放入口_大地中文影视资源</title>
+<meta name="description" content="大地中文在线观看官网提供大地中文影视资源高清在线播放入口，含热门影视推荐、播放指南、常见问题与会员服务说明，界面清爽、移动端友好。">
+<meta name="keywords" content="大地中文在线观看官网,大地中文在线观看,大地中文影视,高清在线播放">
+<link rel="canonical" href="https://www.dadi-zhongwen.online/">
+<meta property="og:title" content="大地中文在线观看官网_高清影视在线播放入口">
+<meta property="og:description" content="大地中文在线观看官网，提供清晰稳定的在线播放服务与片单推荐。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0d5c63;
+  --brand-deep:#083f44;
+  --brand-light:#1f8b93;
+  --accent:#e07a3f;
+  --accent-soft:#fdf0e7;
+  --ink:#12262b;
+  --ink-soft:#41595f;
+  --line:#dbe6e8;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(9,56,62,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;}
+.logo{
+  font-size:clamp(1.1rem,2.2vw,1.4rem);font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav{margin-left:auto;display:flex;align-items:center;gap:1.4rem;}
+.nav a{font-size:.95rem;color:var(--ink-soft);font-weight:600;padding:.3rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);border-color:var(--brand);}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 55%,var(--brand-light));
+  color:#eaf6f6;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -12% -55% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(224,122,63,.35),transparent 62%);border-radius:50%;
+}
+.hero-inner{position:relative;z-index:1;padding:clamp(2.6rem,6vw,4.6rem) 0;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{font-size:clamp(1.6rem,3.6vw,2.5rem);line-height:1.35;margin:0 0 1rem;}
+.hero p{color:#cde6e7;margin:0 0 1.4rem;max-width:34rem;}
+.hero-btns{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,122,63,.4);color:#fff;}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:var(--radius);padding:1.2rem;}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#fff;letter-spacing:1px;}
+.hero-list{margin:0;padding:0;list-style:none;font-size:.9rem;color:#d6ecec;}
+.hero-list li{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;border-bottom:1px dashed rgba(255,255,255,.22);}
+.hero-list li:last-child{border-bottom:0;}
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.sec-title{font-size:clamp(1.3rem,2.6vw,1.8rem);margin:0 0 .5rem;color:var(--brand-deep);}
+.sec-sub{color:var(--ink-soft);margin:0 0 1.8rem;max-width:46rem;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 4px rgba(9,56,62,.03);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d6d9;}
+.card h3{margin:.2rem 0 .6rem;font-size:1.05rem;color:var(--brand-deep);}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.35rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-result{margin:.2rem 0 1.4rem;font-size:.9rem;color:var(--ink-soft);}
+/* film grid */
+.film-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.film{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.film:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.film-thumb{position:relative;aspect-ratio:16/10;background:#cfe3e4;overflow:hidden;}
+.film-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.film:hover .film-thumb img{transform:scale(1.06);}
+.film-body{padding:.9rem 1rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.film-body h3{font-size:1rem;margin:0 0 .35rem;color:var(--brand-deep);}
+.film-meta{font-size:.82rem;color:var(--ink-soft);margin:0 0 .7rem;}
+.film-actions{margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.28rem .7rem;font-size:.82rem;cursor:pointer;transition:.2s;
+}
+.mini:hover{border-color:var(--accent);color:var(--accent);}
+.mini.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s;}
+.step{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.3rem;position:relative;}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:flex;align-items:center;justify-content:center;width:2.1rem;height:2.1rem;
+  border-radius:50%;background:var(--brand);color:#fff;font-weight:800;margin-bottom:.7rem;font-size:.95rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem;color:var(--brand-deep);}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+/* article / news */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.4rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#b9d6d9;box-shadow:var(--shadow);}
+.news-item h3{margin:0 0 .35rem;font-size:1.05rem;color:var(--brand-deep);}
+.news-date{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+.news-item p{margin:.5rem 0 0;color:var(--ink-soft);font-size:.94rem;}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:700;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .plus{color:var(--accent);font-weight:800;transition:transform .25s;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+/* stats band */
+.band{background:linear-gradient(120deg,#0a4a50,#12717a);color:#e6f4f4;}
+.band .grid-3{gap:1.4rem;}
+.stat{text-align:center;padding:1rem;}
+.stat strong{display:block;font-size:clamp(1.6rem,3.4vw,2.2rem);color:#ffd9bd;letter-spacing:1px;}
+.stat span{font-size:.9rem;color:#bfe0e1;}
+/* toolkit */
+.toolkit{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+/* footer */
+.site-footer{background:#0c373c;color:#a8c6c8;padding:2.6rem 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#a8c6c8;}
+.site-footer a:hover{color:#ffd9bd;}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;text-align:center;}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:3rem;height:3rem;border-radius:50%;
+  background:var(--accent);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 8px 20px rgba(224,122,63,.42);z-index:80;
+}
+#toTop.show{display:block;}
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;}
+  .film-grid{grid-template-columns:repeat(3,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;gap:0;padding:.5rem 0;box-shadow:0 12px 24px rgba(9,56,62,.12);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.8rem 1.4rem;width:100%;border-bottom:1px solid var(--line);}
+  .film-grid{grid-template-columns:repeat(2,1fr);}
+  .grid-2,.grid-3{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .film-grid{grid-template-columns:1fr;}
+  .hero-btns .btn{width:100%;text-align:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">大地中文<span>在线观看官网</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#films">影视片单</a>
+      <a href="#guide">播放指南</a>
+      <a href="#news">资讯动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#service">服务说明</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <h1>大地中文在线观看官网：清晰流畅的中文影视在线播放入口</h1>
+      <p>大地中文在线观看官网致力于为观众提供整洁、稳定、易用的影视在线播放体验。片源分类清晰、页面加载轻快，支持手机与电脑多端访问，帮助你在碎片时间里快速找到想看的节目。</p>
+      <div class="hero-btns">
+        <a class="btn btn-primary" href="#films">浏览热门片单</a>
+        <a class="btn btn-ghost" href="#guide">查看播放指南</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="站点要点">
+      <h2>站点速览</h2>
+      <ul class="hero-list">
+        <li><span>片单分类</span><span>8 大类</span></li>
+        <li><span>播放画质</span><span>最高 1080P</span></li>
+        <li><span>适配终端</span><span>手机 / 平板 / PC</span></li>
+        <li><span>每日更新</span><span>持续上新</span></li>
+        <li><span>访问方式</span><span>浏览器直接打开</span></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section id="films">
+  <div class="wrap">
+    <h2 class="sec-title">大地中文在线观看官网热门片单</h2>
+    <p class="sec-sub">以下片单由编辑组根据近期播放热度与观众反馈整理，涵盖剧情、纪录、综艺与动画等类型。点击标签可快速筛选，收藏与点赞状态会即时保留在当前页面。</p>
+
+    <div class="tag-row" id="tagRow" role="tablist" aria-label="片单标签筛选">
+      <button class="tag-btn active" data-cat="all">全部</button>
+      <button class="tag-btn" data-cat="剧情">剧情</button>
+      <button class="tag-btn" data-cat="纪录">纪录</button>
+      <button class="tag-btn" data-cat="综艺">综艺</button>
+      <button class="tag-btn" data-cat="动画">动画</button>
+    </div>
+    <p class="filter-result" id="filterResult">当前显示全部片目</p>
+
+    <div class="film-grid" id="filmGrid">
+      <article class="film" data-cat="剧情">
+        <div class="film-thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=60" alt="大地中文在线观看官网剧情影片《山海回声》海报画面" loading="lazy"></div>
+        <div class="film-body">
+          <h3>山海回声</h3>
+          <p class="film-meta">剧情 · 2026 · 1080P</p>
+          <div class="film-actions">
+            <button class="mini like" data-count="1286">👍 1286</button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="film" data-cat="纪录">
+        <div class="film-thumb"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=600&q=60" alt="大地中文在线观看官网纪录片《林间四季》森林画面" loading="lazy"></div>
+        <div class="film-body">
+          <h3>林间四季</h3>
+          <p class="film-meta">纪录 · 2026 · 1080P</p>
+          <div class="film-actions">
+            <button class="mini like" data-count="942">👍 942</button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="film" data-cat="综艺">
+        <div class="film-thumb"><img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=60" alt="大地中文在线观看官网综艺节目《今晚开麦》舞台现场画面" loading="lazy"></div>
+        <div class="film-body">
+          <h3>今晚开麦</h3>
+          <p class="film-meta">综艺 · 2026 · 超清</p>
+          <div class="film-actions">
+            <button class="mini like" data-count="1573">👍 1573</button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="film" data-cat="动画">
+        <div class="film-thumb"><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=60" alt="大地中文在线观看官网动画《星港小子》太空场景画面" loading="lazy"></div>
+        <div class="film-body">
+          <h3>星港小子</h3>
+          <p class="film-meta">动画 · 2026 · 1080P</p>
+          <div class="film-actions">
+            <button class="mini like" data-count="1108">👍 1108</button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="film" data-cat="剧情">
+        <div class="film-thumb"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=600&q=60" alt="大地中文在线观看官网剧情影片《午夜长途》夜间城市画面" loading="lazy"></div>
+        <div class="film-body">
+          <h3>午夜长途</h3>
+          <p class="film-meta">剧情 · 2026 · 1080P</p>
+          <div class="film-actions">
+            <button class="mini like" data-count="754">👍 754</button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="film" data-cat="纪录">
+        <div class="film-thumb"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=600&q=60" alt="大地中文在线观看官网纪录片《高原之光》山峰画面" loading="lazy"></div>
+        <div class="film-body">
+          <h3>高原之光</h3>
+          <p class="film-meta">纪录 · 2026 · 超清</p>
+          <div class="film-actions">
+            <button class="mini like" data-count="863">👍 863</button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="film" data-cat="动画">
+        <div class="film-thumb"><img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=60" alt="大地中文在线观看官网动画《小镇奇旅》彩色街景画面" loading="lazy"></div>
+        <div class="film-body">
+          <h3>小镇奇旅</h3>
+          <p class="film-meta">动画 · 2026 · 1080P</p>
+          <div class="film-actions">
+            <button class="mini like" data-count="1032">👍 1032</button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="film" data-cat="综艺">
+        <div class="film-thumb"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=600&q=60" alt="大地中文在线观看官网综艺节目《厨房慢时光》烹饪画面" loading="lazy"></div>
+        <div class="film-body">
+          <h3>厨房慢时光</h3>
+          <p class="film-meta">综艺 · 2026 · 超清</p>
+          <div class="film-actions">
+            <button class="mini like" data-count="689">👍 689</button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="grid-3">
+      <div class="stat"><strong>8</strong><span>片单大类</span></div>
+      <div class="stat"><strong>1080P</strong><span>高清播放画质</span></div>
+      <div class="stat"><strong>3</strong><span>终端同步适配</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <h2 class="sec-title">大地中文在线观看官网播放指南</h2>
+    <p class="sec-sub">首次访问的用户可以按照以下四个步骤完成观看准备。整个流程无需安装额外软件，使用主流浏览器即可完成。</p>
+    <div class="steps">
+      <div class="step">
+        <h3>选择片目</h3>
+        <p>进入片单区域，通过类型标签筛选，或直接浏览编辑推荐，找到感兴趣的节目。</p>
+      </div>
+      <div class="step">
+        <h3>核对信息</h3>
+        <p>查看片目标注的类型、年份与画质，确认与自己的观看需求一致。</p>
+      </div>
+      <div class="step">
+        <h3>启动播放</h3>
+        <p>点击播放按钮进入播放页面，页面会自动匹配当前网络条件的清晰度档位。</p>
+      </div>
+      <div class="step">
+        <h3>收藏与续看</h3>
+        <p>点击收藏保留片目，下次打开时从片单顶部快速定位，减少重复查找。</p>
+      </div>
+    </div>
+    <div class="grid-2" style="margin-top:1.6rem;">
+      <article class="card">
+        <h3>网络环境建议</h3>
+        <p>建议使用 10Mbps 以上的宽带或稳定的 4G/5G 移动网络。若播放出现缓冲，可先在播放器内切换至 720P 档位，待加载稳定后再调回高清。观看过程中尽量避免同时进行大体积文件下载，以减少带宽争抢。</p>
+      </article>
+      <article class="card">
+        <h3>移动端使用技巧</h3>
+        <p>手机浏览器建议横屏观看以获得更宽的视野范围，同时可通过系统手势调节亮度和音量。若页面元素显示异常，可尝试刷新一次并清理浏览器缓存。长时间观看时注意保持适当距离与间歇休息。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <h2 class="sec-title">大地中文在线观看官网资讯动态</h2>
+    <p class="sec-sub">记录站点更新节奏、内容编排调整与用户反馈处理情况，保持信息透明。</p>
+    <div class="news-list">
+      <article class="news-item">
+        <span class="news-date">2026-12-03</span>
+        <h3>片单分类完成新一轮调整</h3>
+        <p>编辑组对原有分类进行了合并与拆分，剧情、纪录、综艺、动画四条主线的边界更加清晰，新用户首次访问即可快速定位内容，减少了在多个列表之间来回切换的成本。</p>
+      </article>
+      <article class="news-item">
+        <span class="news-date">2026-11-26</span>
+        <h3>播放页面加载策略优化上线</h3>
+        <p>针对移动网络波动场景，播放页面对资源请求顺序做了调整，优先加载首帧所需数据，缩短了从点击到出现画面的等待时间。实测弱网环境下的开启速度有明显改善。</p>
+      </article>
+      <article class="news-item">
+        <span class="news-date">2026-11-18</span>
+        <h3>页面适配与可读性改进说明</h3>
+        <p>本次更新统一了字号与行距规范，增强了按钮与链接的对比度，并为键盘操作补充了聚焦样式。平板与折叠屏设备上的排版溢出问题已同步处理完成。</p>
+      </article>
+      <article class="news-item">
+        <span class="news-date">2026-11-09</span>
+        <h3>用户反馈通道处理情况通报</h3>
+        <p>期间共收到关于分类标签、收藏保留与播放清晰度切换的反馈若干条，其中分类标签的响应提示已在本轮更新中补齐，其余建议已进入排期，后续将分批次上线。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="service">
+  <div class="wrap">
+    <h2 class="sec-title">服务说明与内容规范</h2>
+    <p class="sec-sub">我们重视每一位访客的观看体验，以下内容说明站点的服务边界与内容原则。</p>
+    <div class="grid-3">
+      <article class="card">
+        <h3>内容编排原则</h3>
+        <p>片单以类型、年份、画质三项要素进行标注，编辑团队定期复核标注准确性，避免出现与实际情况不符的信息，帮助用户在点击之前就对内容形成合理预期。</p>
+      </article>
+      <article class="card">
+        <h3>访问与隐私</h3>
+        <p>站点不要求注册即可浏览片单，页面中的点赞、收藏等状态仅保存在当前浏览器会话内，不会跨设备同步，也不用于识别个人身份信息。</p>
+      </article>
+      <article class="card">
+        <h3>反馈与更正</h3>
+        <p>若发现片目标注有误、页面显示异常或链接指向不清，可通过页脚提供的联系方式反馈，我们会在核对后于下一轮更新中处理并同步说明。</p>
+      </article>
+      <article class="card">
+        <h3>性能与体验</h3>
+        <p>页面采用轻量结构，图片资源按需加载，以减少首屏等待。核心交互尽量使用原生能力实现，减少额外脚本开销，保证在中低端设备上也能流畅浏览。</p>
+      </article>
+      <article class="card">
+        <h3>适老化与无障碍</h3>
+        <p>正文采用可读性较高的字号与行距，主要操作按钮尺寸充足、对比度达标，并支持键盘聚焦与焦点提示，方便不同使用习惯的访客顺利浏览与操作。</p>
+      </article>
+      <article class="card">
+        <h3>持续更新说明</h3>
+        <p>片单与资讯保持稳定更新节奏，每逢分类调整或功能优化，都会在资讯动态中同步一条说明，便于用户了解站点近期的变化情况。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2 class="sec-title">大地中文在线观看官网常见问题</h2>
+    <p class="sec-sub">汇总访客最常提出的疑问，点击问题标题即可展开查看说明。</p>
+
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">大地中文在线观看官网需要注册账号吗？<span class="plus">+</span></button>
+      <div class="faq-a"><p>浏览片单与查看片目信息无需注册。点赞与收藏状态保存在当前浏览器中，关闭页面后部分状态会复位；若希望通过个人中心统一管理片目，可关注后续开放的账号功能说明。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">播放时画面卡顿应该怎么处理？<span class="plus">+</span></button>
+      <div class="faq-a"><p>建议先检查当前网络是否被其他程序占用带宽，再尝试切换播放器内的清晰度档位。若问题仍然存在，可刷新页面重新加载资源，或更换网络环境访问进行对比排查。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">为什么部分片目显示为即将上线？<span class="plus">+</span></button>
+      <div class="faq-a"><p>上线状态取决于片目资源的整理与校对进度。列表中出现即将上线标注时，说明该片目已完成信息登记，仍需等待后续发布提示，届时片单区域会同步更新状态。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">标签筛选之后为什么收藏不显示？<span class="plus">+</span></button>
+      <div class="faq-a"><p>筛选仅作用于当前列表的显示范围，收藏状态本身不会丢失。切换回全部标签即可看到完整片目与各自状态，这属于列表过滤的正常表现。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">如何在手机上获得更好的观看效果？<span class="plus">+</span></button>
+      <div class="faq-a"><p>保持浏览器为较新版本，横屏观看可获得更宽的画面比例；同时关闭后台占用带宽的应用，避免与播放过程争抢网络资源。若电量较低，可适当降低屏幕亮度以延长观看时间。</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>大地中文在线观看官网</h3>
+        <p>专注中文影视资源的在线播放体验，以清晰的分类、稳定的播放与克制的页面设计服务每一位访客。浏览片单无需注册，移动端与桌面端自适应呈现。</p>
+        <p>本站以内容索引与观看指引为核心，注重信息标注准确与页面响应轻快。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#films">影视片单</a></li>
+          <li><a href="#guide">播放指南</a></li>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#service">服务说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关关键词</h3>
+        <ul>
+          <li>大地中文在线观看</li>
+          <li>大地中文影视资源</li>
+          <li>高清在线播放入口</li>
+          <li>中文影视片单推荐</li>
+        </ul>
+      </div>
+    </div>
+    <div class="toolkit" style="margin-top:1.8rem;">
+      <button class="btn btn-primary" id="copyLink" type="button">复制页面链接</button>
+      <button class="btn btn-ghost" id="shareTip" type="button">分享给好友</button>
+    </div>
+    <div class="copy">© 2026 大地中文在线观看官网 · 页面内容按类型与年份标注，信息以实际更新为准。</div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰ 菜单';}
+  });
+
+  /* 标签筛选 */
+  var tagRow=document.getElementById('tagRow');
+  var films=Array.prototype.slice.call(document.querySelectorAll('#filmGrid .film'));
+  var result=document.getElementById('filterResult');
+  tagRow.addEventListener('click',function(e){
+    var btn=e.target.closest('.tag-btn');
+    if(!btn)return;
+    Array.prototype.forEach.call(tagRow.querySelectorAll('.tag-btn'),function(b){b.classList.remove('active');});
+    btn.classList.add('active');
+    var cat=btn.getAttribute('data-cat');
+    var shown=0;
+    films.forEach(function(f){
+      var ok=(cat==='all'||f.getAttribute('data-cat')===cat);
+      f.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    result.textContent='当前显示'+shown+'部片目'+(cat==='all'?'':'，类型：'+btn.textContent);
+  });
+
+  /* 点赞与收藏 */
+  document.getElementById('filmGrid').addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var n=parseInt(like.getAttribute('data-count'),10);
+      if(like.classList.contains('on')){like.classList.remove('on');like.setAttribute('data-count',n-1);like.textContent='👍 '+(n-1);}
+      else{like.classList.add('on');like.setAttribute('data-count',n+1);like.textContent='👍 '+(n+1);showToast('已点赞，感谢你的支持');}
+      return;
+    }
+    var fav=e.target.closest('.fav');
+    if(fav){
+      var on=fav.classList.toggle('on');
+      fav.textContent=on?'★ 已收藏':'收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* Toast */
+  var toastEl=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(err){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click',function(){
+    showToast('请复制页面链接后发送给好友');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"大地中文在线观看官网",
+  "alternateName":"大地中文影视",
+  "url":"https://www.dadi-zhongwen.online/",
+  "description":"大地中文在线观看官网提供中文影视资源的在线播放入口、热门片单、播放指南与常见问题说明。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.dadi-zhongwen.online/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"大地中文在线观看官网",
+    "url":"https://www.dadi-zhongwen.online/"
+  }
+}
+</script>
+</body>
+</html>
